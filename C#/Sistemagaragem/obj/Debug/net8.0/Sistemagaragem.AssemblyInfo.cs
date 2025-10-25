@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sistemagaragem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d396845e0ff4cf59fab5fc7ef926566efd232949")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4fc0aba4ef80686484b702026d1ae3f7e4ba57c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sistemagaragem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sistemagaragem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

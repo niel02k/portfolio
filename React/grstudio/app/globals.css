@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fundo: #0b0c0e;
+  --color-painel: #15171b;
+  --color-linha: #2a2e35;
+  --color-borda: #626975;
+  --color-texto: #f2f3f5;
+  --color-suave: #a9afb9;
+  --color-acento: #c8f135;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-titulo: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; color-scheme: dark; }
+body { background: var(--color-fundo); color: var(--color-texto); font-family: var(--font-sans); overflow-x: clip; }
+:focus-visible { outline: 3px solid var(--color-acento); outline-offset: 3px; }
+
+@layer components {
+  .titulo { font-family: var(--font-titulo); font-weight: 800; text-transform: uppercase; line-height: 0.95; }
+  .botao { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; gap: 0.5rem;
+    padding: 0.75rem 1.25rem; border-radius: 0.25rem; font-weight: 700; text-align: center; cursor: pointer;
+    transition: filter 0.2s, border-color 0.2s; }
+  .botao-principal { background: var(--color-acento); color: #0b0c0e; }
+  .botao-principal:hover { filter: brightness(1.1); }
+  .botao-secundario { border: 1px solid var(--color-borda); }
+  .botao-secundario:hover { border-color: var(--color-acento); }
+  .campo { width: 100%; min-width: 0; min-height: 3rem; border-radius: 0.25rem; border: 1px solid var(--color-borda);
+    background: var(--color-fundo); padding: 0.75rem; font-size: 1rem; }
+  .campo[aria-invalid="true"] { border-color: #ff8a80; }
+}
+
+.revelar-oculto { opacity: 0; transform: translateY(1.25rem); }
+.revelar { transition: opacity 0.6s ease, transform 0.6s ease; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .revelar { transition: none; }
+}
